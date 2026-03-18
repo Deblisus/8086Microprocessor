@@ -1,0 +1,459 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Jan 14 10:56:27 2026
+# Process ID         : 15204
+# Current directory  : C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.runs/synth_1
+# Command line       : vivado.exe -log Main8086.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Main8086.tcl
+# Log file           : C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.runs/synth_1/Main8086.vds
+# Journal file       : C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.runs/synth_1\vivado.jou
+# Running On         : Laptop-Rafa
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 258V
+# CPU Frequency      : 3302 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 8
+# Host memory        : 33873 MB
+# Swap memory        : 6442 MB
+# Total Virtual      : 40316 MB
+# Available Virtual  : 24545 MB
+#-----------------------------------------------------------
+source Main8086.tcl -notrace
+create_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 491.949 ; gain = 211.047
+Command: read_checkpoint -auto_incremental -incremental C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/utils_1/imports/synth_1/ALU.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/utils_1/imports/synth_1/ALU.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Main8086 -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 15200
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 999.555 ; gain = 496.551
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Main8086' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:61]
+INFO: [Synth 8-3491] module 'MemoryFileBytes' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemoryFileBytes.vhd:36' bound to instance 'MEM' of component 'MemoryFileBytes' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:309]
+INFO: [Synth 8-638] synthesizing module 'MemoryFileBytes' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemoryFileBytes.vhd:50]
+INFO: [Synth 8-256] done synthesizing module 'MemoryFileBytes' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemoryFileBytes.vhd:50]
+INFO: [Synth 8-3491] module 'MemoryInterface' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemoryInterface.vhd:34' bound to instance 'MEM_INTER' of component 'MemoryInterface' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:321]
+INFO: [Synth 8-638] synthesizing module 'MemoryInterface' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemoryInterface.vhd:49]
+INFO: [Synth 8-256] done synthesizing module 'MemoryInterface' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemoryInterface.vhd:49]
+INFO: [Synth 8-3491] module 'SegmentRegisterFile' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/SegmentRegisterFile.vhd:36' bound to instance 'SEGREG' of component 'SegmentRegisterFile' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:334]
+INFO: [Synth 8-638] synthesizing module 'SegmentRegisterFile' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/SegmentRegisterFile.vhd:65]
+INFO: [Synth 8-256] done synthesizing module 'SegmentRegisterFile' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/SegmentRegisterFile.vhd:65]
+INFO: [Synth 8-3491] module 'GeneralRegisterFIle' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/GeneralRegisterFIle.vhd:36' bound to instance 'GENREG' of component 'GeneralRegisterFIle' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:361]
+INFO: [Synth 8-638] synthesizing module 'GeneralRegisterFIle' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/GeneralRegisterFIle.vhd:55]
+INFO: [Synth 8-256] done synthesizing module 'GeneralRegisterFIle' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/GeneralRegisterFIle.vhd:55]
+INFO: [Synth 8-3491] module 'TempReg' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/TempReg.vhd:34' bound to instance 'TMPA' of component 'TempReg' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:378]
+INFO: [Synth 8-638] synthesizing module 'TempReg' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/TempReg.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'TempReg' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/TempReg.vhd:47]
+INFO: [Synth 8-3491] module 'TempReg' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/TempReg.vhd:34' bound to instance 'TMPB' of component 'TempReg' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:387]
+INFO: [Synth 8-3491] module 'ALU' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/ALU.vhd:36' bound to instance 'ALUX' of component 'ALU' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:397]
+INFO: [Synth 8-638] synthesizing module 'ALU' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/ALU.vhd:55]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/ALU.vhd:72]
+INFO: [Synth 8-256] done synthesizing module 'ALU' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/ALU.vhd:55]
+INFO: [Synth 8-3491] module 'MemAddrGenerator' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemAddrGenerator.vhd:36' bound to instance 'ADDRGEN' of component 'MemAddrGenerator' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:413]
+INFO: [Synth 8-638] synthesizing module 'MemAddrGenerator' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemAddrGenerator.vhd:45]
+INFO: [Synth 8-256] done synthesizing module 'MemAddrGenerator' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemAddrGenerator.vhd:45]
+INFO: [Synth 8-3491] module 'AddrTempReg' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/AddrTempReg.vhd:34' bound to instance 'TMPADDR' of component 'AddrTempReg' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:420]
+INFO: [Synth 8-638] synthesizing module 'AddrTempReg' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/AddrTempReg.vhd:45]
+INFO: [Synth 8-256] done synthesizing module 'AddrTempReg' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/AddrTempReg.vhd:45]
+INFO: [Synth 8-3491] module 'Zeroer' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Zeroer.vhd:34' bound to instance 'ZEROS' of component 'Zeroer' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:429]
+INFO: [Synth 8-638] synthesizing module 'Zeroer' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Zeroer.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'Zeroer' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Zeroer.vhd:42]
+INFO: [Synth 8-3491] module 'FlagRegister' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/FlagRegister.vhd:34' bound to instance 'FLAGSX' of component 'FlagRegister' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:435]
+INFO: [Synth 8-638] synthesizing module 'FlagRegister' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/FlagRegister.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'FlagRegister' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/FlagRegister.vhd:47]
+INFO: [Synth 8-3491] module 'MainControl' declared at 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:36' bound to instance 'CTRL' of component 'MainControl' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:446]
+INFO: [Synth 8-638] synthesizing module 'MainControl' [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:98]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:286]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:295]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:313]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:322]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:344]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:362]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:612]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:630]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:799]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:808]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:821]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:830]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:862]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:871]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:881]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:899]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:1236]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:1255]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:1273]
+INFO: [Synth 8-226] default block is never used [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:1411]
+INFO: [Synth 8-256] done synthesizing module 'MainControl' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:98]
+INFO: [Synth 8-256] done synthesizing module 'Main8086' (0#1) [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/Main8086.vhd:61]
+WARNING: [Synth 8-4767] Trying to implement RAM 'memFile_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM has multiple writes via different ports in same process. If RAM inferencing intended, write to one port per process. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM "memFile_reg" dissolved into registers
+WARNING: [Synth 8-6014] Unused sequential element TAUpper_reg was removed.  [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:148]
+WARNING: [Synth 8-6014] Unused sequential element IGetData_reg was removed.  [C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MainControl.vhd:123]
+WARNING: [Synth 8-7129] Port carry in module MainControl is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:13 ; elapsed = 00:00:17 . Memory (MB): peak = 1293.879 ; gain = 790.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:20 . Memory (MB): peak = 1293.879 ; gain = 790.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:20 . Memory (MB): peak = 1293.879 ; gain = 790.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+got a mismatch SegmentRegisterFile
+got a mismatch GeneralRegisterFIle
+WARNING: [Synth 8-6702] IncrSynth : Design change found in an area of the design that prevents previous synthesis information being used, Reverting to default synthesis
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 1297.840 ; gain = 794.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 1297.840 ; gain = 794.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:56 ; elapsed = 00:01:06 . Memory (MB): peak = 1297.840 ; gain = 794.836
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : Design change found in an area of the design that prevents previous synthesis information being used
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   20 Bit       Adders := 1     
+	   2 Input   17 Bit       Adders := 2     
+	   2 Input   16 Bit       Adders := 1     
+	   3 Input   16 Bit       Adders := 1     
+	   4 Input   16 Bit       Adders := 1     
++---XORs : 
+	   2 Input     16 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               20 Bit    Registers := 2     
+	               16 Bit    Registers := 21    
+	                8 Bit    Registers := 1029  
+	                3 Bit    Registers := 6     
+	                1 Bit    Registers := 28    
++---Muxes : 
+	   2 Input 8200 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 3     
+	   2 Input   20 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 62    
+	   3 Input   16 Bit        Muxes := 8     
+	   4 Input   16 Bit        Muxes := 2     
+	   2 Input   12 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 13    
+	   2 Input    7 Bit        Muxes := 5     
+	   2 Input    6 Bit        Muxes := 10    
+	   2 Input    5 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 48    
+	   3 Input    3 Bit        Muxes := 5     
+	   8 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 7     
+	   2 Input    1 Bit        Muxes := 244   
+	   3 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "data41" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "data41" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "p_0_out" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+WARNING: [Synth 8-7129] Port carry in module MainControl is either unconnected or has no load
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[8]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[9]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[10]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[11]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[12]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[13]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[14]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[15]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[16]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[17]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[18]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[19]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[20]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[21]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[22]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[23]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[24]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[25]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[26]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[27]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[28]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[29]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[30]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[31]' (FDE) to 'CTRL/state_reg[6]'
+INFO: [Synth 8-3886] merging instance 'CTRL/state_reg[6]' (FDE) to 'CTRL/state_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (CTRL/\state_reg[7] )
+INFO: [Synth 8-3886] merging instance 'CTRL/SRegSelB_reg[1]' (FD) to 'CTRL/QRdEnC_reg'
+INFO: [Synth 8-3886] merging instance 'CTRL/SRegSelC_reg[2]' (FDR) to 'CTRL/SRegSelC_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (CTRL/QRdEnC_reg)
+INFO: [Synth 8-3886] merging instance 'CTRL/SRegRdEnB_reg' (FD) to 'CTRL/SRegSelB_reg[2]'
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:36 ; elapsed = 00:02:29 . Memory (MB): peak = 1487.504 ; gain = 984.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++--------------+------------------+-----------+----------------------+---------------+
+|Module Name   | RTL Object       | Inference | Size (Depth x Width) | Primitives    | 
++--------------+------------------+-----------+----------------------+---------------+
+|Main8086__GC0 | SEGREG/QFile_reg | Implied   | 8 x 8                | RAM16X1S x 8  | 
++--------------+------------------+-----------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:40 ; elapsed = 00:02:34 . Memory (MB): peak = 1540.730 ; gain = 1037.727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++--------------+------------------+-----------+----------------------+---------------+
+|Module Name   | RTL Object       | Inference | Size (Depth x Width) | Primitives    | 
++--------------+------------------+-----------+----------------------+---------------+
+|Main8086__GC0 | SEGREG/QFile_reg | Implied   | 8 x 8                | RAM16X1S x 8  | 
++--------------+------------------+-----------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:46 ; elapsed = 00:02:51 . Memory (MB): peak = 1564.336 ; gain = 1061.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:50 ; elapsed = 00:02:56 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:50 ; elapsed = 00:02:56 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:51 ; elapsed = 00:02:56 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:51 ; elapsed = 00:02:57 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:52 ; elapsed = 00:02:58 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:52 ; elapsed = 00:02:58 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    27|
+|3     |LUT1     |     2|
+|4     |LUT2     |   221|
+|5     |LUT3     |   326|
+|6     |LUT4     |  2411|
+|7     |LUT5     |  1320|
+|8     |LUT6     | 14004|
+|9     |MUXF7    |  2203|
+|10    |MUXF8    |  1024|
+|11    |RAM16X1S |     8|
+|12    |FDRE     |  8653|
+|13    |IBUF     |     1|
+|14    |OBUF     |   183|
+|15    |OBUFT    |    76|
++------+---------+------+
+
+Report Instance Areas: 
++------+------------+--------------------+------+
+|      |Instance    |Module              |Cells |
++------+------------+--------------------+------+
+|1     |top         |                    | 30460|
+|2     |  ALUX      |ALU                 |    16|
+|3     |  CTRL      |MainControl         | 13839|
+|4     |  FLAGSX    |FlagRegister        |     5|
+|5     |  GENREG    |GeneralRegisterFIle |   191|
+|6     |  MEM       |MemoryFileBytes     | 15816|
+|7     |  MEM_INTER |MemoryInterface     |    20|
+|8     |  SEGREG    |SegmentRegisterFile |   188|
+|9     |  TMPA      |TempReg             |    83|
+|10    |  TMPADDR   |AddrTempReg         |    24|
+|11    |  TMPB      |TempReg_0           |    17|
++------+------------+--------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:52 ; elapsed = 00:02:58 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:52 ; elapsed = 00:02:59 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+Synthesis Optimization Complete : Time (s): cpu = 00:01:52 ; elapsed = 00:02:59 . Memory (MB): peak = 1691.488 ; gain = 1188.484
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.500 . Memory (MB): peak = 1753.551 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3262 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 1886.059 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 8 instances were transformed.
+  RAM16X1S => RAM32X1S (RAMS32): 8 instances
+
+Synth Design complete | Checksum: adb6ad7
+INFO: [Common 17-83] Releasing license: Synthesis
+164 Infos, 6 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:00 ; elapsed = 00:03:11 . Memory (MB): peak = 1886.059 ; gain = 1389.102
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.067 . Memory (MB): peak = 1886.059 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.runs/synth_1/Main8086.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1886.059 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Main8086_utilization_synth.rpt -pb Main8086_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Jan 14 11:00:01 2026...

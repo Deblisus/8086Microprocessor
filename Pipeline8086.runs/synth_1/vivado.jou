@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Jan 14 10:56:27 2026
+# Process ID         : 15204
+# Current directory  : C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.runs/synth_1
+# Command line       : vivado.exe -log Main8086.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Main8086.tcl
+# Log file           : C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.runs/synth_1/Main8086.vds
+# Journal file       : C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.runs/synth_1\vivado.jou
+# Running On         : Laptop-Rafa
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 258V
+# CPU Frequency      : 3302 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 8
+# Host memory        : 33873 MB
+# Swap memory        : 6442 MB
+# Total Virtual      : 40316 MB
+# Available Virtual  : 24545 MB
+#-----------------------------------------------------------
+source Main8086.tcl -notrace

@@ -1,0 +1,21 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Pipeline8086.srcs/sources_1/new/ALU.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/AddrTempReg.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/GeneralRegisterFIle.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/MainControl.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/MemAddrGenerator.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/MemoryFileBytes.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/MemoryInterface.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/SegmentRegisterFile.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/TempReg.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/Zeroer.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/Main8086.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/MemoryFile.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/RegisterFile.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/loader.vhd" \
+"../../../../Pipeline8086.srcs/sources_1/new/FlagRegister.vhd" \
+"../../../../Pipeline8086.srcs/sim_1/new/sim8086.vhd" \
+
+# Do not sort compile order
+nosort

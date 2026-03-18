@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/MemoryFileBytes.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'MemoryFileBytes'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Poli/An3/SCS/Pipeline8086/Pipeline8086.srcs/sources_1/new/SegmentRegisterFile.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'SegmentRegisterFile'

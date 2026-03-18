@@ -1,0 +1,22 @@
+; ESI -> string
+; returns: EAX = length, EDX = checksum
+
+start:
+    XOR eax, eax        ; length = 0                        33 C0
+    XOR edx, edx        ; checksum = 0			    33 D2
+
+loop_scan:
+    XOR ebx, ebx        ; clear EBX so BL is zero-extended  33 DB
+    MOV bl, [esi]       ; load byte    r/m: 100, reg: 011   8A 1C
+    OR  bl, bl          ; set ZF if byte == 0		    0A DB
+    JZ  done            ; only conditional jump used        74 0D (+13)
+
+    INC eax             ; length++			    81 C0 01 00
+    ADD edx, ebx        ; checksum += byte  dx:010 bx:011   03 D3
+    INC esi             ; advance pointer		    81 C6 01 00
+    JMP loop_scan       ; repeat			    E9 EB FF (-21)
+
+done:
+    ; EAX = length, EDX = checksum
+    RET						 	    FF -Done 
+ 

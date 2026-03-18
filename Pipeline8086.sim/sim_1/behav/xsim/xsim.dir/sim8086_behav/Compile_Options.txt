@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "sim8086_behav" "xil_defaultlib.sim8086" -log "elaborate.log" 

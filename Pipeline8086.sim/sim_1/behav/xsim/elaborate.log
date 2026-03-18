@@ -1,0 +1,30 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot sim8086_behav xil_defaultlib.sim8086 -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.numeric_std
+Compiling architecture behavioral of entity xil_defaultlib.MemoryFileBytes [memoryfilebytes_default]
+Compiling architecture behavioral of entity xil_defaultlib.MemoryInterface [memoryinterface_default]
+Compiling architecture behavioral of entity xil_defaultlib.SegmentRegisterFile [segmentregisterfile_default]
+Compiling architecture behavioral of entity xil_defaultlib.GeneralRegisterFIle [generalregisterfile_default]
+Compiling architecture behavioral of entity xil_defaultlib.TempReg [tempreg_default]
+Compiling architecture behavioral of entity xil_defaultlib.ALU [alu_default]
+Compiling architecture behavioral of entity xil_defaultlib.MemAddrGenerator [memaddrgenerator_default]
+Compiling architecture behavioral of entity xil_defaultlib.AddrTempReg [addrtempreg_default]
+Compiling architecture behavioral of entity xil_defaultlib.Zeroer [zeroer_default]
+Compiling architecture behavioral of entity xil_defaultlib.FlagRegister [flagregister_default]
+Compiling architecture behavioral of entity xil_defaultlib.MainControl [maincontrol_default]
+Compiling architecture behavioral of entity xil_defaultlib.Main8086 [main8086_default]
+Compiling architecture behavioral of entity xil_defaultlib.sim8086
+Built simulation snapshot sim8086_behav
